@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyBnWO6hu1lZb34WIHpeEpU5xwTmdTLhP40</string>
+	<key>GCM_SENDER_ID</key>
+	<string>999054279439</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>hk.edu.hkctsvt.ct404es00904</string>
+	<key>PROJECT_ID</key>
+	<string>ct404esproject-e4dcf</string>
+	<key>STORAGE_BUCKET</key>
+	<string>ct404esproject-e4dcf.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:999054279439:ios:83fd3ab1e0a51ea5f5f47a</string>
+	<key>DATABASE_URL</key>
+	<string>https://ct404esproject-e4dcf-default-rtdb.firebaseio.com</string>
+</dict>
+</plist>
